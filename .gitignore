@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Env / secrets
+*.env
+.env
+backend/.env
+frontend/.env
+
+# OS / editor
+.DS_Store
+
+# accidental copies
+ubuntu@69.62.108.167/
